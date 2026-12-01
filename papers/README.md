@@ -6,7 +6,7 @@
 | 论文 | 方向 | 关联产品 | 更新 |
 | --- | --- | --- | --- |
 | [ReVAMP：把学习引入运动规划](2025-revamp-informed-planning.md) | 实时运动规划 | Franka FR3 | 2026-11 |
-| [TiltXter：用电刺激渲染倾角](2024-tiltxter-electro-tactile.md) | 触觉反馈 / 遥操作 | — | 2026-12 |
+| [TiltXter：用电刺激渲染倾角](2024-tiltxter-electro-tactile.md) | 触觉反馈 / 遥操作 | Omega.7 | 2026-12 |
 
 ## 写作纪律
 
